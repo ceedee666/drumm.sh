@@ -55,7 +55,7 @@ The lectures and the labs take place on the following days:
 |      | 11.11.26 | **No lab**                                                                                            |
 |   47 | 17.11.26 | **Reading Week**                                                                                      |
 |      | 18.11.26 | **Reading Week**                                                                                      |
-|   48 | 24.11.26 | Protocols                                                                                             |
+|   48 | 24.11.26 | [Protocols](protocols.html)                                                                           |
 |      | 25.11.26 | [Lab 3](https://codeberg.org/ceedee666/systems-integration/src/branch/main/lab/rpc.md)                |
 |   49 | 01.12.26 | Enterprise integration patterns                                                                       |
 |      | 02.12.26 | [Lab 4](https://codeberg.org/ceedee666/systems-integration/src/branch/main/lab/apache-karavan.md)     |
