@@ -57,11 +57,11 @@ The lectures and the labs take place on the following days:
 |      | 18.11.26 | **Reading Week**                                                                                      |
 |   48 | 24.11.26 | [Protocols](protocols.html)                                                                           |
 |      | 25.11.26 | [Lab 3](https://codeberg.org/ceedee666/systems-integration/src/branch/main/lab/rpc.md)                |
-|   49 | 01.12.26 | Enterprise integration patterns                                                                       |
+|   49 | 01.12.26 | [Enterprise integration patterns](enterprise-integration-patterns.html)                               |
 |      | 02.12.26 | [Lab 4](https://codeberg.org/ceedee666/systems-integration/src/branch/main/lab/apache-karavan.md)     |
-|   50 | 08.12.26 | Enterprise integration patterns                                                                       |
+|   50 | 08.12.26 | [Enterprise integration patterns](enterprise-integration-patterns.html)                               |
 |      | 09.12.26 | [Lab 5](https://codeberg.org/ceedee666/systems-integration/src/branch/main/lab/connect-to-karavan.md) |
-|   51 | 15.12.26 | Enterprise integration patterns                                                                       |
+|   51 | 15.12.26 | [Enterprise integration patterns](enterprise-integration-patterns.html)                               |
 |      | 16.12.26 | [Lab 6](https://codeberg.org/ceedee666/systems-integration/src/branch/main/lab/messaging.md)          |
 |   52 | 22.12.26 | Reliabilit & Performance                                                                              |
 |      | 23.12.26 | **No lecture**                                                                                        |
