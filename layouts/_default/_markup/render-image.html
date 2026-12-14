@@ -1,11 +1,24 @@
 {{- $dest := .Destination -}}
 {{- $isExternal := or (hasPrefix $dest "http://") (hasPrefix $dest "https://") (hasPrefix $dest "//") (hasPrefix $dest "/") (hasPrefix $dest "data:") -}}
+{{- /* Treat a title like "width:70%" as a width override instead of a title. */ -}}
+{{- $title := .Title -}}
+{{- $width := "" -}}
+{{- with .Title -}}
+  {{- if hasPrefix . "width:" -}}
+    {{- $width = strings.TrimPrefix "width:" . -}}
+    {{- $title = "" -}}
+  {{- end -}}
+{{- end -}}
+{{- $style := "" -}}
+{{- with $width -}}
+  {{- $style = printf "width: %s" . -}}
+{{- end -}}
 {{- if $isExternal -}}
-<img src="{{ $dest | safeURL }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+<img class="img-fluid d-block mx-auto"{{ with $style }} style="{{ . }}"{{ end }} src="{{ $dest | safeURL }}" alt="{{ .Text }}"{{ with $title }} title="{{ . }}"{{ end }}>
 {{- else -}}
 {{- $src := path.Join .Page.File.Dir $dest | relURL -}}
 {{- with .Page.Resources.GetMatch (strings.TrimPrefix "./" $dest) -}}
   {{- $src = .RelPermalink -}}
 {{- end -}}
-<img src="{{ $src }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+<img class="img-fluid d-block mx-auto"{{ with $style }} style="{{ . }}"{{ end }} src="{{ $src }}" alt="{{ .Text }}"{{ with $title }} title="{{ . }}"{{ end }}>
 {{- end -}}
