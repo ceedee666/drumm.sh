@@ -6,7 +6,7 @@ published: true
 tags: ["FH Aachen", "Python"]
 ---
 
-**An updated version of this course is now avsilabele on
+**An updated version of this course is now available on
 [OpenHPI](https://open.hpi.de/courses/python2025).**
 
 This is a archived version of the Python for Beginners MOOC. The course
@@ -115,7 +115,7 @@ in the course and rated it 4,6 from 5 stars.
 - [Week 4 Unit 4: Writing data to files](week4_unit4_writing_data)
 - [Week 4 Unit 4: Self-test](week4_unit4_selftest)
 - [Week 4 Unit 4: Exercise](week4_unit4_exercise)
-- [Week 4 Unit 5: Formatting output ](week4_unit5_formatting_output)
+- [Week 4 Unit 5: Formatting output](week4_unit5_formatting_output)
 - [Week 4 Unit 5: Self-test](week4_unit5_selftest)
 - [Week 4 Unit 5: Exercise](week4_unit5_exercise)
 - [Week 4 Unit 6: String methods](week4_unit6_string_methods)
